@@ -70,6 +70,16 @@ h1 {
   line-height: 1.65;
 }
 
+.view {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: var(--wish-blue);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
 .button {
   display: inline-block;
   padding: 14px 24px;
